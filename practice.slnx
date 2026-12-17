@@ -1,7 +1,21 @@
-<Solution>
-  <Configurations>
-    <Platform Name="x64" />
-    <Platform Name="x86" />
-  </Configurations>
-  <Project Path="practice.vcxproj" />
-</Solution>
+#include <iostream>
+#include <string>
+int main()
+{
+	std::string name;
+
+	std::cout << "What is your name?";
+
+	std::getline(std::cin, name);
+
+	std::cout << "Hello, " << name << "!\n";
+
+	std::cout << "I will teach you C++" << "\n";
+
+	int firstnum = 5;
+
+	int secondnum = 2;
+
+	std::cout << "The sum is " << (firstnum + secondnum) << "\n";
+
+}
